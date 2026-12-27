@@ -302,6 +302,7 @@ vmCvar_t g_debugPlayerHitboxes;
 vmCvar_t g_voting;        // see VOTEF_ defines
 
 vmCvar_t g_corpses; // dynamic body que FIXME: limit max bodies by var value
+vmCvar_t g_classChange;
 
 // os support - this SERVERINFO cvar specifies supported client operating systems on server
 // supported platforms are in the 'oss_t' enum
@@ -644,6 +645,7 @@ cvarTable_t gameCvarTable[] =
 	{ &g_debugAnim,                       "g_debuganim",                       "0",                          CVAR_CHEAT,                                      0, qfalse, qfalse },
 
 	{ &g_corpses,                         "g_corpses",                         "0",                          CVAR_LATCH | CVAR_ARCHIVE,                       0, qfalse, qfalse },
+	{ &g_classChange,                     "g_classChange",                     "0",                          CVAR_ARCHIVE,                                    0, qtrue,  qfalse },
 	{ &g_realHead,                        "g_realHead",                        "1",                          0,                                               0, qfalse, qfalse },
 	{ &g_skipCorrection,                  "g_skipCorrection",                  "1",                          0,                                               0, qfalse, qfalse },
 	{ &g_extendedNames,                   "g_extendedNames",                   "1",                          0,                                               0, qfalse, qfalse },
