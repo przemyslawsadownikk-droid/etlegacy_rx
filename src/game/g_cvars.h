@@ -286,6 +286,7 @@ extern vmCvar_t g_debugPlayerHitboxes;
 extern vmCvar_t g_voting; ///< see VOTEF_* defines
 
 extern vmCvar_t g_corpses;
+extern vmCvar_t g_classChange;
 
 extern vmCvar_t g_realHead;
 
